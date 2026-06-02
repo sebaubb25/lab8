@@ -1,0 +1,2 @@
+Rut: 12.345.678-9 | Nombre: Juan Perez | Hora de salida: 18:20 [TIEMPO EXTRA: 1h 20m]
+Rut: 12.345.678-9 | Nombre: Juan Perez | Hora de salida: 18:20 [TIEMPO EXTRA: 1h 20m]

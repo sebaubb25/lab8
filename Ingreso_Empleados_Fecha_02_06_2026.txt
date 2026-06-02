@@ -1,0 +1,2 @@
+Rut: 12.345.678-9 | Nombre: Juan Perez | Hora de ingreso: 08:45 [ATRASO]
+Rut: 12.345.678-9 | Nombre: Juan Perez | Hora de ingreso: 08:45 [ATRASO]
